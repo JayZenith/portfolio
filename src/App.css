@@ -89,10 +89,6 @@ a:hover {
   letter-spacing: 0.06em;
 }
 
-.project-title {
-  color: var(--dim);
-}
-
 .tag {
   font-family: "JetBrains Mono", ui-monospace, monospace;
   font-size: 0.85rem;
@@ -108,16 +104,11 @@ a:hover {
   color: var(--dim);
 }
 
-.project ul {
+.project p {
   margin: 12px 0 0;
-  padding-left: 18px;
   color: var(--muted);
 }
 
-.project li {
-  margin-bottom: 8px;
-}
-
-.project li::marker {
-  color: var(--red);
+.project p:last-child {
+  margin-bottom: 14px;
 }
