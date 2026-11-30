@@ -13,12 +13,12 @@ const projects = [
       { label: 'write-up', href: 'https://jayzenith.github.io/CL/BLOG.html' },
       { label: 'code', href: 'https://github.com/JayZenith/CL' },
     ],
-    text: 'class-incremental continual imagenet. swr keeps the net learning, but resets the head rows of classes it stops training, erasing them. leaving the head out of swr fixes it.',
+    text: 'Continual learning on Continual ImageNet, made class-incremental: 300 tasks, one shared head, no task hints. Tested how selective weight resets (SWR) and replay trade off learning new classes against remembering old ones, 6 seeds each. SWR keeps the network learning, but it was resetting the head rows of classes it stopped training, which erased them. Leaving the head out of SWR keeps that memory.',
   },
   {
     name: 'PREDICT',
     links: [{ label: 'code', href: 'https://github.com/JayZenith/PREDICTv888' }],
-    text: 'rl coding agents that predict test results before running them. the reactive agent learned to quit after one failed test. the predictive one never did and won every seed.',
+    text: "RL on coding agents (Qwen3-1.7B, MBPP, real interpreter feedback). Two matched agents: one predicts each test's result before running it, one just reacts. With a cost per test run, the reactive agent learned to quit after its first failed test. The predictive one never did and won all 3 seeds. Its predictions were mostly wrong, so the gain isn't foresight.",
   },
   {
     name: 'GLYPH',
@@ -26,7 +26,7 @@ const projects = [
       { label: 'write-up', href: 'https://jayzenith.github.io/GLYPH/' },
       { label: 'code', href: 'https://github.com/JayZenith/GLYPH' },
     ],
-    text: 'post-training stack for a rust coding agent: synthetic traces, sft, rl on real cargo execution, evals.',
+    text: 'End-to-end post-training for a Qwen3-4B Rust coding agent: synthetic traces, full SFT, RL on real Cargo execution, pass@8 evals, and a TUI to watch it work. RL edged out SFT but not significantly, and auditing my own write-up turned up claims I had to correct.',
   },
 ];
 
@@ -42,7 +42,7 @@ function MainPage() {
             </a>
           ))}
         </nav>
-        <p>i do research on continual learning and rl post-training, and study what others are finding.</p>
+        <p>ML research across the stack: pretraining, post-training, evals, and how neural nets adapt over time.</p>
       </header>
 
       {projects.map((project) => (
