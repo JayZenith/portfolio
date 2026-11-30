@@ -5,25 +5,16 @@
     <link rel="icon" type="image/svg+xml" href="%PUBLIC_URL%/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#0b0b0c" />
-    <meta
-      name="description"
-      content="Jay Zenith builds post-training systems for tool-using LLM agents: verifier-based environments, RL training infrastructure, and auxiliary learning objectives."
-    />
+    <meta name="description" content="Jay Zenith, research engineer. Continual learning (plasticity vs. memory, SWR and replay), RL post-training for coding agents, merged llama.cpp and sglang PRs." />
     <meta name="author" content="Jay Zenith" />
     <meta name="robots" content="index, follow" />
-    <meta property="og:title" content="Jay Zenith - post-training systems for tool-using LLM agents" />
-    <meta
-      property="og:description"
-      content="PREDICT: a post-training study of reactive vs. predictive coding agents on Verifiers and PRIME-RL. Both arms learned; the predictive one did not outperform, and the write-up isolates why."
-    />
+    <meta property="og:title" content="Jay Zenith, research engineer" />
+    <meta property="og:description" content="Jay Zenith, research engineer. Continual learning (plasticity vs. memory, SWR and replay), RL post-training for coding agents, merged llama.cpp and sglang PRs." />
     <meta property="og:type" content="profile" />
     <meta property="og:site_name" content="Jay Zenith" />
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Jay Zenith - post-training systems for tool-using LLM agents" />
-    <meta
-      name="twitter:description"
-      content="PREDICT: a post-training study of reactive vs. predictive coding agents on Verifiers and PRIME-RL."
-    />
+    <meta name="twitter:title" content="Jay Zenith, research engineer" />
+    <meta name="twitter:description" content="Jay Zenith, research engineer. Continual learning (plasticity vs. memory, SWR and replay), RL post-training for coding agents, merged llama.cpp and sglang PRs." />
     <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -50,46 +41,9 @@
   </head>
   <body>
     <div id="root">
-      <main class="page">
-        <header class="hero">
-          <h1 class="name">JAY ZENITH</h1>
-          <div class="links">
-            <a href="https://github.com/JayZenith">[github]</a>
-            <a href="https://twitter.com/jayz3nith">[x]</a>
-          </div>
-          <p class="lede">
-            I built PREDICT to understand the post-training stack end to end, while testing whether
-            an agent could learn to predict the consequences of its own actions before observing the
-            result, using coding as the testbed.
-          </p>
-          <p class="lede">
-            Now I’m most intrigued by self-improving agent systems: how they could take on more of
-            the research required to improve their successors, develop better research judgment,
-            coordinate and explore across many trajectories, and remain understandable and aligned
-            as that capability compounds.
-          </p>
-        </header>
-
-        <section class="block">
-          <ul class="list">
-            <li>
-              <a href="https://jayzenith.github.io/PREDICT/" class="row">
-                <span class="title">predict</span>
-              </a>
-              <p class="desc">
-                <strong>Reactive vs. Predictive Post-Training for Coding Agents.</strong> I trained
-                two Qwen3-4B coding agents on the same verifier-backed environment using Prime
-                Intellect's Verifiers and PRIME-RL: reactive test-and-recover with GRPO versus
-                predictive KEEP/REVISE with GRPO + auxiliary CE. Both improved with RL, but the
-                predictive arm did not outperform. Trajectory analysis showed why: rollouts that
-                chose REVISE almost never recovered, while cheap test feedback made direct
-                observation more useful than foresight.
-                <a class="blog-link" href="https://jayzenith.github.io/PREDICT/">[read the study]</a>
-                <a class="blog-link" href="https://github.com/JayZenith/PREDICT">[code]</a>
-              </p>
-            </li>
-          </ul>
-        </section>
+      <main>
+        <h1>JAY ZENITH</h1>
+        <p>Research engineer. <a href="https://jayzenith.github.io/CL/BLOG.html">CL</a> · <a href="https://github.com/JayZenith/PREDICTv888">PREDICT</a> · <a href="https://jayzenith.github.io/GLYPH/">GLYPH</a> · <a href="/resume.pdf">resume</a> · <a href="https://github.com/JayZenith">github</a></p>
       </main>
     </div>
     <!--
