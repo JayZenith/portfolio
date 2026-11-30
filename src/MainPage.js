@@ -42,7 +42,7 @@ function MainPage() {
             </a>
           ))}
         </nav>
-        <p>ML research across the stack: pretraining, post-training, evals, and how neural nets adapt over time.</p>
+        <p>I train models and run experiments on how they learn: RL post-training for coding agents, and continual learning on image classifiers.</p>
       </header>
 
       {projects.map((project) => (
